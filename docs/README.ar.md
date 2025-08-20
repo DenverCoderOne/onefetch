@@ -1,17 +1,19 @@
-<h3 align="center"><img src="assets/onefetch.svg" height="130px"></h3>
+<div dir="rtl">
+
+<h3 align="center"><img src="../assets/onefetch.svg" height="130px"></h3>
 
 <h5 align="center">أداة سطر أوامر لعرض معلومات Git مكتوبة بلغة Rust</h5>
 
 <p align="center">
 	<a href="https://crates.io/crates/onefetch"><img src="https://img.shields.io/crates/v/onefetch.svg" alt="cargo"></a>
 	<a href="https://github.com/o2sh/onefetch/actions"><img src="https://github.com/o2sh/onefetch/workflows/CI/badge.svg" alt="Build Status"></a>
-  	<a href="https://github.com/o2sh/onefetch/wiki/language-Support"><img src="assets/language-badge.svg"></a>
+  <a href="https://github.com/o2sh/onefetch/wiki/language-Support"><img src="assets/language-badge.svg"></a>
 	<a href="https://github.com/o2sh/onefetch/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22"><img src="https://img.shields.io/github/issues/o2sh/onefetch/help%20wanted?color=green" alt="help wanted"></a>
-	<a href="./LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
-	<img src="assets/msrv-badge.svg">
+	<a href="../LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
+	<img src="../assets/msrv-badge.svg">
 </p>
 
-<img src="assets/screenshot-1.png" align="right" height="240px">
+<img src="../assets/screenshot-1.png" align="left" height="240px">
 
 **Onefetch** هي أداة لسطر الأوامر مكتوبة بلغة `Rust` تعرض معلومات عن المشروع وإحصاءات الشيفرة المصدرية لمستودع Git محلي مباشرةً على الطرفية.
 الأداة تعمل بالكامل دون الحاجة إلى اتصال بالشبكة - لا يتطلب الأمر أي وصول للإنترنت.
@@ -20,7 +22,7 @@
 
 تتعرف الأداة تلقائيًا على رخص البرمجيات مفتوحة المصدر من النصوص وتوفر للمستخدم معلومات قيّمة مثل: توزيع الشيفرة، التغييرات غير المُدمجة، عدد التبعيات (بحسب مدير الحزم)، المساهمين الأكثر نشاطًا (بعدد الالتزامات)، الحجم على القرص، تاريخ الإنشاء، عدد الأسطر (LOC)، وغيرها.
 
-<img src="assets/screenshot-2.png" align="right" height="240px">
+<img src="../assets/screenshot-2.png" align="left" height="240px">
 
 يمكن تهيئة Onefetch عبر وسائط سطر الأوامر لتعرض بالضبط ما تحتاجه وبالطريقة التي تريدها:
 يمكنك تخصيص تنسيقات ASCII/النصوص، تعطيل خطوط المعلومات، تجاهل الملفات والمجلدات، الإخراج بعدة صيغ (Json, Yaml)، وغير ذلك.
@@ -28,6 +30,8 @@
 حتى الآن، تدعم الأداة أكثر من **50 لغة برمجة مختلفة**.
 إذا لم تكن لغتك المفضلة مدعومة: يمكنك فتح طلب (Issue) وسيتم إضافة الدعم لها.
 
-المساهمات مرحب بها جدًا! راجع [CONTRIBUTING](CONTRIBUTING.md) لمزيد من التفاصيل.
+المساهمات مرحب بها جدًا! راجع [CONTRIBUTING](../CONTRIBUTING.md) لمزيد من التفاصيل.
 
 ### المزيد: \[[الويكي](https://github.com/o2sh/onefetch/wiki)\] \[[التثبيت](https://github.com/o2sh/onefetch/wiki/Installation)\] \[[البدء السريع](https://github.com/o2sh/onefetch/wiki/getting-started)\]
+
+</div>
