@@ -9,7 +9,7 @@
 	<a href="../LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
 	<img src="../assets/msrv-badge.svg">
 </p>
-<img src="../assets/screenshot-1.png" align="left" height="240px">
+<img src="../assets/screenshot-1.png" align="left" height="250px">
 <bdi>Onefetch</bdi> هي أداة لسطر الأوامر مكتوبة بلغة <bdi>Rust</bdi> تعرض معلومات وإحصائيات عن مشروع <bdi>Git</bdi> المحلي على الطرفية.
 الأداة لا تحتاج إلى إتصال بالشبكة للعمل.
 
@@ -17,7 +17,7 @@
 
 تتعرف الأداة تلقائيًا على رخص البرمجيات مفتوحة المصدر من النصوص وتوفر للمستخدم معلومات قيّمة مثل: توزيع الشيفرة، التغييرات غير المُدمجة، عدد التبعيات (بحسب مدير الحزم)، المساهمين الأكثر نشاطًا (بعدد الالتزامات)، الحجم على القرص، تاريخ الإنشاء، عدد الأسطر (<bdi>LOC</bdi>)، وغيرها.
 
-<img src="../assets/screenshot-2.png" align="left" height="240px">
+<img src="../assets/screenshot-2.png" align="left" height="250px">
 
 يمكن تهيئة <bdi>Onefetch</bdi> عبر وسائط سطر الأوامر لتعرض بالضبط ما تحتاجه وبالطريقة التي تريدها:
 يمكنك تخصيص تنسيقات <bdi>ASCII</bdi>/النصوص، تعطيل خطوط المعلومات، تجاهل الملفات والمجلدات، الإخراج بعدة صيغ (<bdi>Json</bdi>, <bdi>Yaml</bdi>)، وغير ذلك.
