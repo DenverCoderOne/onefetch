@@ -31,6 +31,6 @@
 
 المساهمة مرحب بها جداً! لمزيد من التفاصيل راجع [هذا الملف](../CONTRIBUTING.md).
 
-### روابط إضافية: $[الويكي](https://github.com/o2sh/onefetch/wiki)$ $[التثبيت](https://github.com/o2sh/onefetch/wiki/Installation)$ $[البدء](https://github.com/o2sh/onefetch/wiki/getting-started)$
+### روابط إضافية: \[[الويكي](https://github.com/o2sh/onefetch/wiki)\] \[[التثبيت](https://github.com/o2sh/onefetch/wiki/Installation)\] \[[البدء](https://github.com/o2sh/onefetch/wiki/getting-started)\]
 
 </div>
